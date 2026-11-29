@@ -1,3 +1,4 @@
+### District-Wise MGNREGA Dashboard
 
 An interactive Power BI dashboard for exploring rural employment statistics under MGNREGA across districts, with a focus on employment demand, work generation, expenditure, and project status.
 
